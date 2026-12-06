@@ -1,31 +1,31 @@
 class PortwayBeta < Formula
   desc "Lightweight connectivity through Proxy, Forward, and VNet modes (beta)"
   homepage "https://github.com/acexy/portway"
-  version "0.1.18.beta"
+  version "0.1.19.beta"
   license "Apache-2.0"
   conflicts_with "portway", because: "both install the portway binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/acexy/portway/releases/download/v0.1.18.beta/portway-darwin-arm64.tar"
-      sha256 "177aaad6108927e54f01b9e8f82ce344738fb297676b5340cfd3d0039e951be1"
+      url "https://github.com/acexy/portway/releases/download/v0.1.19.beta/portway-darwin-arm64.tar"
+      sha256 "0f2b5dcf061815a4bb2683a4ab4115d3785f1a004f4a9011015464d1a4c3fb26"
     end
 
     on_intel do
-      url "https://github.com/acexy/portway/releases/download/v0.1.18.beta/portway-darwin-amd64.tar"
-      sha256 "3f2d678448516cfdc52b273243bd0c9c302e99d9a92f94e45603e4fe6bcb43f2"
+      url "https://github.com/acexy/portway/releases/download/v0.1.19.beta/portway-darwin-amd64.tar"
+      sha256 "f9bcbf02ebf050746bd53722e5c909299d31665529bf2e48a9419f6738befead"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/acexy/portway/releases/download/v0.1.18.beta/portway-linux-arm64.tar"
-      sha256 "1d9ea98c891dfd817df1caa78826754abb95af285b35683d25a88c4abe912584"
+      url "https://github.com/acexy/portway/releases/download/v0.1.19.beta/portway-linux-arm64.tar"
+      sha256 "3a7d58b9e7882ab98c01c447f0914f424f5b5e707b2f3483c796ea0c01ee58fc"
     end
 
     on_intel do
-      url "https://github.com/acexy/portway/releases/download/v0.1.18.beta/portway-linux-amd64.tar"
-      sha256 "5db1da24d57760acd0105adf5784afbbaf677c191859ff7bba760c07de1c1260"
+      url "https://github.com/acexy/portway/releases/download/v0.1.19.beta/portway-linux-amd64.tar"
+      sha256 "c1d76845d643d317c4fd3ed4d59aca636559729f44f79acd9091c7682b4973f2"
     end
   end
 

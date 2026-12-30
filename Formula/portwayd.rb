@@ -5,25 +5,25 @@ class Portwayd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/acexy/portway/releases/download/v0.1.20/portway-darwin-arm64.tar"
-      sha256 "33a64e5508f321384f350a37bf11a1d2a32bb2915a577261ded71df5228c2b84"
+      url "https://github.com/acexy/portway/releases/download/v0.2.0/portway-darwin-arm64.tar"
+      sha256 "9231358cf4546f928dc60ed731bfaf168de3013e389b99dbc4c66d79cabb5c1c"
     end
 
     on_intel do
-      url "https://github.com/acexy/portway/releases/download/v0.1.20/portway-darwin-amd64.tar"
-      sha256 "2baa897f6aee17e2943caf87562f1ada6a50b2eee117e1a963a685d3ff81ad68"
+      url "https://github.com/acexy/portway/releases/download/v0.2.0/portway-darwin-amd64.tar"
+      sha256 "cb9a73f3a2ea0072a2f84cfd5efeeddb01e10bfc7c807a999b3094db4b1484f5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/acexy/portway/releases/download/v0.1.20/portway-linux-arm64.tar"
-      sha256 "ce4cf7acdb03b7e3bc39ddf723cf114c07473f7893e32fe0fb42e2496bd8c675"
+      url "https://github.com/acexy/portway/releases/download/v0.2.0/portway-linux-arm64.tar"
+      sha256 "98312f5f26dc6e19c72a5ef8f7a726143510127610fb44be683ad69cd21a1f80"
     end
 
     on_intel do
-      url "https://github.com/acexy/portway/releases/download/v0.1.20/portway-linux-amd64.tar"
-      sha256 "5e9c645fc8439d27b59b765c6510343ab7d3504024c090cfe5bb089959beb0a3"
+      url "https://github.com/acexy/portway/releases/download/v0.2.0/portway-linux-amd64.tar"
+      sha256 "7301c78e6fdb89ed38d6a68292cc2193d69a72d9728d917f5270aa5f628af1c4"
     end
   end
 
